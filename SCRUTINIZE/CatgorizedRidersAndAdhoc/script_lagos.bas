@@ -35,7 +35,8 @@ Sub CategorizeRidersAdhocAndHubOfficers()
                       "Kingsley Okoye", "Ocheli Joyce", "OLAWALE ODEYINGBO", _
                       "GRACE OKPARA", "Lasaki Nimotallahi(T)", "Oteikwu Godfrey", _
                       "Ronald Usoro", "SHAKIRAT ISHOLA", "OGUNLEYE JEREMIAH", _
-                      "BASIL ULUGBE")
+                      "BASIL ULUGBE", "EMMANUEL GEORGE", "Ugbe Chinonso", _
+                      "Omonigbehin Adetunji")
 
     ' In House Cleaner list
     cleanerList = Array("Zainab Uthman", "Cares Akohamen")
